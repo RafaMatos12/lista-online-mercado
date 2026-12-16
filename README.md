@@ -1,3 +1,3 @@
 # Lista Online Mercado
 
-Uma lista online de mercado para grupo de famílias.
+Uma lista online de mercado para grupo de Famílias.
